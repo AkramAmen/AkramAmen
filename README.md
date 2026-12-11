@@ -1,4 +1,3 @@
-
 <!-- ================= HEADER ================= -->
 
 <div align="center">
@@ -33,151 +32,25 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Data Structures](https://img.shields.io/badge/Data_Structures-6A5ACD?style=flat)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
 
 <!-- ================= ABOUT ME ================= -->
 
-```csharp
-// Welcome to my developer profile
+```dart
+// tools_I_use organized
 
-class AkramAmen
-{
-    string Name = "AkramAmen";
-
-    string Role = "Aspiring Software Developer";
-
-    string[] ProgrammingLanguages =
-    {
-        "C++", "C#"
-    };
-
-    string[] WebDevelopment =
-    {
-        "HTML", "CSS"
-    };
-
-    string[] Database =
-    {
-        "SQL Server"
-    };
-
-    string[] Tools =
-    {
-        "Git", "GitHub"
-    };
-
-    string[] Skills =
-    {
-        "Data Structures",
-        "Problem Solving",
-        "Software Development"
-    };
-
-    string[] Learning =
-    {
-        "Flutter",
-        "Application Development"
-    };
-
-    string Goal =
-        "Turning Ideas Into Real Software";
-
-    string Status =
-        "Always Learning...";
+class About extends Me {
+  const myTools = {
+    "ProgrammingLanguages" : { "C++", "C#" },
+    "OtherLanguages" : { "HTML", "CSS", "Markdown" },
+    "Database" : { "SQL Server" },
+    "Frameworks" : { "Flutter" },
+    "Editors" : { "Visual Studio", "VS Code" },
+    "Platforms" : { "Windows" },
+    "OtherTools" : { "Git", "GitHub" },
+    "CoreSkills" : { "Data Structures", "Problem Solving" },
+    "Projects" : { "Managemensales", "taskmanagement", "My Notes" }
+  };
 }
-```
-
-- 💻 Passionate about software development.
-- 🌱 Learning Flutter and Data Structures.
-- 🗄️ Interested in database management systems.
-- 🚀 Building practical and useful applications.
-- 🧠 Improving my problem-solving skills.
-- 📫 Reach me at **akram.amen120@gmail.com**
-- ⚡ Fun fact: Every error is a new lesson!
-
----
-
-<!-- ================= PROJECTS ================= -->
-
-## 🚀 My Projects
-
-| Project | Description |
-| :--- | :--- |
-| 🛒 **Managemensales** | Sales Management System |
-| 📋 **taskmanagement** | Task Management Application |
-| 📝 **My Notes** | Notes Management Application |
-
-<div align="center">
-
-[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkramAmen?tab=repositories)
-
-</div>
-
----
-
-<!-- ================= STATISTICS ================= -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<div align="center">
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AkramAmen&theme=github_dark" alt="GitHub Stats"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AkramAmen&theme=github_dark" alt="Top Languages"/>
-
-<br>
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AkramAmen&theme=github_dark" alt="Contribution Activity"/>
-
-</div>
-
----
-
-<!-- ================= SNAKE ================= -->
-
-<h2 align="center">🐍 My Contribution Snake</h2>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkramAmen/AkramAmen/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AkramAmen/AkramAmen/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/AkramAmen/AkramAmen/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
----
-
-<!-- ================= CONTACT ================= -->
-
-<h2 align="center">🤝 Connect With Me</h2>
-
-<div align="center">
-
-<a href="https://github.com/AkramAmen">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:akram.amen120@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 Developer Mindset
-
-> "The best way to learn programming is to keep building."
-
-### ⭐ Thanks for visiting my profile!
-
-**Made with ❤️ by AkramAmen**
-
-<sub>Design inspired by <a href="https://github.com/SP-XD">SP-XD</a>.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:36BCF7&height=110&section=footer" width="100%"/>
-
-</div>
